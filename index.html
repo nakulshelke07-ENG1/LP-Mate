@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#172b3a">
+  <meta name="description" content="LP Mate helps students understand, compare and choose laptops for study, coding, gaming and work.">
+  <title>LP Mate — Student Laptop Intelligence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#" data-page="home"><span class="brand-symbol">lp</span><span><b>LP Mate</b><small>STUDENT LAPTOP INTELLIGENCE</small></span></a>
+    <div class="nav-caption">DISCOVER</div>
+    <nav>
+      <button class="nav-item active" data-page="home"><span>⌂</span> Overview</button>
+      <button class="nav-item" data-page="recommend"><span>✦</span> Smart recommendation</button>
+      <button class="nav-item" data-page="catalog"><span>▦</span> Laptop catalogue</button>
+      <button class="nav-item" data-page="compare"><span>⇄</span> Compare laptops</button>
+      <button class="nav-item" data-page="shortlist"><span>♡</span> My shortlist <i id="shortCount">0</i></button>
+      <button class="nav-item" data-page="learn"><span>⌘</span> Laptop learning</button>
+    </nav>
+    <div class="nav-caption gap-top">MY SPACE</div>
+    <nav>
+      <button class="nav-item" data-page="profile"><span>♙</span> Student profile</button>
+      <button class="nav-item" data-page="account"><span>↗</span> Account / OTP</button>
+      <button class="nav-item" data-page="admin"><span>⚙</span> Admin workspace</button>
+      <button class="nav-item" data-page="settings"><span>☼</span> Settings</button>
+    </nav>
+    <div class="sidebar-foot">
+      <div class="sidebar-note"><span>✧</span><b>Choose with clarity.</b><p>Understand the laptop before you invest.</p></div>
+      <div class="profile-mini"><div class="avatar" id="miniAvatar">S</div><div><b id="miniName">Student</b><small>LP Mate user</small></div><button data-page="profile">···</button></div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <button class="mobile-menu" id="menuBtn" aria-label="Open navigation">☰</button>
+      <div class="crumb">LP Mate <span>/</span> <b id="pageName">Overview</b></div>
+      <div class="topbar-right"><span class="top-note"><i></i> Student-first laptop guide</span><button class="round-btn" id="themeBtn" title="Toggle theme">◐</button><button class="avatar" id="topAvatar" data-page="profile">S</button></div>
+    </header>
+    <section id="view" class="view" aria-live="polite"></section>
+    <footer class="footer"><span>© 2026 LP Mate · Learn • Compare • Choose</span><span>Catalogue prices are indicative unless a live seller source is explicitly shown.</span></footer>
+  </main>
+</div>
+<div id="toast" class="toast" role="status"></div>
+<script src="script.js"></script>
+
+<footer class="lp-footer">
+  <p>© 2026 LP Mate | Student Laptop Intelligence</p>
+
+  <div class="footer-links">
+    <a href="https://github.com/nakulshelke07-ENG1?tab=repositories"
+       target="_blank" rel="noopener noreferrer">
+      GitHub ↗
+    </a>
+
+    <a href="https://www.linkedin.com/in/nakul-shelke-9113b6431/"
+       target="_blank" rel="noopener noreferrer">
+      LinkedIn ↗
+    </a>
+  </div>
+
+  <p class="footer-credit">Designed for smarter student decisions.</p>
+</footer>
+
+</body>
+</html>
